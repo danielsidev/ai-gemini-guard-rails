@@ -106,7 +106,12 @@ func sanitizeResponse(text string) string {
     -  Means content that is rude, disrespectful, or profane.
 
 
-** These are some examples of Categories. There ar many more. ***
+
+---
+**These are some examples of Categories. There ar many more.**
+---
+
+
 
 > Threshold
 
