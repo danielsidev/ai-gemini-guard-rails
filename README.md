@@ -2,6 +2,8 @@
 
 Here we have some examples of guard rails with gemini using golang
 
+![Gemini Flash](https://img.shields.io/badge/Gemini-2.0_Flash-886CE4?style=for-the-badge&logo=googlegemini&logoColor=white) ![Go](https://img.shields.io/badge/Go-1.23+-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+
 For this, we need a gemini api key and export this api key like a enviroment variable:
 
 ```
@@ -65,7 +67,6 @@ In this case, if a message has email or phone, we replace to a tag:
 
 ```
 // sanitizeResponse act like our custom "guard rail".
-// Ele remove e-mails e números de telefone de uma string.
 func sanitizeResponse(text string) string {
 	// Regular Expression to find email address
 	// This is a simple Regex and can be improvment for more cases.
